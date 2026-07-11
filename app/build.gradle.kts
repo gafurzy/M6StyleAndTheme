@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.styleandtheme"
+    namespace = "com.admb.gafurzy.styleandtheme"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.styleandtheme"
+        applicationId = "com.admb.gafurzy.styleandtheme"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

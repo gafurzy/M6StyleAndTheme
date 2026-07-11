@@ -1,4 +1,4 @@
-package com.dinkes.heri.styleandtheme
+package com.admb.gafurzy.styleandtheme
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package com.dinkes.heri.styleandtheme
+package com.admb.gafurzy.styleandtheme
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
